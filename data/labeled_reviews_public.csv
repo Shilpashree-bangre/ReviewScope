@@ -1,145 +1,145 @@
-﻿brand,product,date,rating,word_count,review_id,sentiment,theme,summary,valid_label,error,prompt_version,model
-Ninja,Ninja Air Fryer,2026-09-27,1.0,78,280e2c796b,negative,cleaning performance,"The appliance is difficult to clean and cooks unevenly, resulting in poor performance and a disappointing user experience.",True,,v1,llama3.2
-Ninja,Ninja Air Fryer,2025-12-27,1.0,111,a64a574df9,negative,cooking performance,"Timer function did not work correctly, leading to a return and cancellation of the purchase.",True,,v1,llama3.2
-Ninja,Ninja Air Fryer,2026-07-27,1.0,63,8fe781cc40,negative,value for money,Disappointed with the product's performance and value for the price,True,,v1,llama3.2
-Ninja,Ninja Air Fryer,2025-11-27,1.0,35,c1ab9c5eca,negative,durability/defects,"Fryer basket sinks under weight, not recommended",True,,v1,llama3.2
-Ninja,Ninja Air Fryer,2026-07-27,1.0,37,a7b96cd650,negative,durability/defects,"The product broke, with issues including a faulty screen and a flimsy handle.",True,,v1,llama3.2
-Ninja,Ninja Air Fryer,2025-11-27,1.0,27,9793fe9451,negative,customer service,Poor customer service from Best Buy and carrier issues with delivery location,True,,v1,llama3.2
-Ninja,Ninja Air Fryer,2026-05-27,,167,531593d6b5,negative,durability/defects,"The product died within two weeks and had multiple issues with its design, including a small size that didn't match the advertised capacity and a plate with rubber stoppers that caused it to creep up and fall out during use.",True,,v1,llama3.2
-Ninja,Ninja Air Fryer,2024-11-27,2.0,16,b8eb310e4f,negative,noise,"Appliance started smoking while in use, filling the house with smoke",True,,v1,llama3.2
-Ninja,Ninja Air Fryer,2025-11-27,2.0,30,d396aa09e0,negative,design/size,Reviewer was deterred from purchasing due to the presence of PFAS in the product.,True,,v1,llama3.2
-Ninja,Ninja Air Fryer,2025-11-27,3.0,25,e5e774512d,negative,noise,"The appliance is very loud, unlike the old Ninja fryer, and the customer is unhappy and plans to return it.",True,,v1,llama3.2
-Ninja,Ninja Air Fryer,2024-11-27,3.0,22,b45a5707df,negative,design/size,Received with cosmetic defects,True,,v1,llama3.2
-Ninja,Ninja Air Fryer,2026-05-27,3.0,218,d83e8b5fbd,positive,cooking performance,"The reviewer finds the Ninja Air Fryer Pro XL to be a solid addition to their kitchen, with good cooking performance and ease of use, despite some minor drawbacks.",True,,v1,llama3.2
-Ninja,Ninja Air Fryer,2026-02-27,3.0,35,2cb1853a9f,negative,noise,"Cooks fast but leaves a lot of smoke, causing my smoke alarm to go off every time I use it.",True,,v1,llama3.2
-Ninja,Ninja Air Fryer,2026-11-13,3.0,35,300d0c8db0,negative,cooking performance,"Disappointed with the air fryer's performance, taking longer than expected to cook potatoes.",True,,v1,llama3.2
-Ninja,Ninja Air Fryer,2026-11-06,3.0,27,0c5ac6459f,mixed,noise,"The air fryer is easy to clean and has good temperature control, but it is very loud.",True,,v1,llama3.2
-Ninja,Ninja Air Fryer,2025-11-27,3.0,60,8562574e40,negative,noise,The reviewer finds the air fryer to be noisy and compares it unfavorably to a cheaper alternative.,True,,v1,llama3.2
-Ninja,Ninja Air Fryer,2025-11-27,3.0,21,d272efd48d,positive,cooking performance,Successfully cooked French fries with some trial and error.,True,,v1,llama3.2
-Ninja,Ninja Air Fryer,2025-11-27,3.0,41,37123bb995,negative,customer service,"Received refurbished product with minor damage, warning others to check products carefully",True,,v1,llama3.2
-Ninja,Ninja Air Fryer,2025-11-27,3.0,17,b71c9cbbbf,negative,other,Air fryer sets off smoke detectors every time,True,,v1,llama3.2
-Ninja,Ninja Air Fryer,2024-11-27,3.0,21,bea93a7aad,negative,durability/defects,Stopped working after 2 weeks,True,,v1,llama3.2
-Ninja,Ninja Air Fryer,2026-05-27,4.0,31,dd9cf3bf86,positive,cooking performance,The product is very good and has helped prepare delicious meals at home.,True,,v1,llama3.2
-Ninja,Ninja Air Fryer,2024-11-27,4.0,240,470365ad0c,positive,cooking performance,"The reviewer is very satisfied with the Ninja air fryer's features, ease of use, and cooking results, but notes some minor drawbacks with the material and design.",True,,v1,llama3.2
-Ninja,Ninja Air Fryer,2026-02-27,4.0,15,fae371bca8,positive,ease of use,Easy to program and has a large basket that works well,True,,v1,llama3.2
-Ninja,Ninja Air Fryer,2026-07-27,4.0,21,650a3e0a38,positive,ease of use,Easy cleanup and perfect size for a family.,True,,v1,llama3.2
-Ninja,Ninja Air Fryer,2025-11-27,4.0,30,60b8668aa7,positive,value for money,"Good product with solid value, even cooking, and lower noise level, with some minor suggestions for improvement",True,,v1,llama3.2
-Ninja,Ninja Air Fryer,2025-11-27,4.0,53,81b428b6c4,positive,ease of use,"Satisfied with the product's ease of use and cleaning, although slightly hotter than the previous model.",True,,v1,llama3.2
-Ninja,Ninja Air Fryer,2026-01-27,4.0,21,bf3a48120c,positive,ease of use,Easy to use and has made frying healthy and easy,True,,v1,llama3.2
-Ninja,Ninja Air Fryer,2025-11-27,4.0,43,1f9a2deda8,positive,ease of use,"Easy to use and clean, a good purchase at a reasonable price.",True,,v1,llama3.2
-Ninja,Ninja Air Fryer,2024-11-27,4.0,67,8358603a6e,positive,cooking performance,"The reviewer is extremely satisfied with the appliance's ability to cook crispy food, particularly with its extra crispy mode.",True,,v1,llama3.2
-Ninja,Ninja Air Fryer,2025-11-27,4.0,39,b44951d4f0,positive,design/size,"Works great, but gets hot on the outside",True,,v1,llama3.2
-Ninja,Ninja Air Fryer,2025-11-27,4.0,16,2e3d213ec1,positive,cooking performance,The air fryer is versatile and offers quick and easy healthier cooking options.,True,,v1,llama3.2
-Ninja,Ninja Air Fryer,2025-11-27,4.0,41,88122d8d09,positive,ease of use,Easy to clean and store due to its square form factor.,True,,v1,llama3.2
-Ninja,Ninja Air Fryer,2026-01-27,4.0,13,4a235da604,positive,value for money,"Good item at a better price, good quality and easy to use.",True,,v1,llama3.2
-Ninja,Ninja Air Fryer,2026-01-27,4.0,12,6aa8e1c6cd,positive,ease of use,Easy to use with good temperature and space.,True,,v1,llama3.2
-Ninja,Ninja Air Fryer,2026-05-27,4.0,40,bc91de43ad,positive,ease of use,Easy to use air fryer,True,,v1,llama3.2
-Ninja,Ninja Air Fryer,2024-11-27,4.0,37,eae95b234b,mixed,value for money,The reviewer likes the air fryer but finds it pricey and has some drawbacks.,True,,v1,llama3.2
-Ninja,Ninja Air Fryer,2024-11-27,4.0,39,ca9cab170f,positive,ease of use,Easy to clean and perfect size for a small family.,True,,v1,llama3.2
-Ninja,Ninja Air Fryer,2026-03-27,4.0,31,ab7ee9b3b6,mixed,value for money,"The air fryer performs well, but the full price is not justified due to the sale price.",True,,v1,llama3.2
-Ninja,Ninja Air Fryer,2025-11-27,4.0,12,e00da8254d,positive,ease of use,Easy to use and great quality,True,,v1,llama3.2
-Ninja,Ninja Air Fryer,2026-05-27,4.0,16,f61fec961f,positive,value for money,The reviewer highly recommends the product for its health benefits and value.,True,,v1,llama3.2
-Ninja,Ninja Air Fryer,2026-06-27,5.0,175,7d53b3c644,positive,cooking performance,"The reviewer is extremely satisfied with the Ninja Air Fryer Pro XL, praising its ability to produce restaurant-quality crispiness with minimal oil and ease of use.",True,,v1,llama3.2
-Ninja,Ninja Air Fryer,2026-02-27,5.0,139,d5aa2f946a,positive,cooking performance,"The reviewer praises the air fryer's ability to cook a variety of foods evenly and quickly, making it a great option for busy individuals.",True,,v1,llama3.2
-Ninja,Ninja Air Fryer,2026-02-27,5.0,379,c8cba6d664,positive,ease of use,"The reviewer finds the air fryer easy to use and extremely versatile, with a nonstick coating that performs exceptionally well and cleaning that is a breeze.",True,,v1,llama3.2
-Ninja,Ninja Air Fryer,2026-05-27,5.0,26,763f1c542f,positive,ease of use,"Easy to clean and use, highly recommended",True,,v1,llama3.2
-Ninja,Ninja Air Fryer,2025-11-27,5.0,38,0e6332f590,positive,ease of use,"Easy to use and efficient, making cooking faster and with less oil.",True,,v1,llama3.2
-Ninja,Ninja Air Fryer,2025-11-27,5.0,71,b3ceb64f8b,positive,cooking performance,"The reviewer is very happy with their air fryer, citing its perfect cooking results and ample space for cooking.",True,,v1,llama3.2
-Ninja,Ninja Air Fryer,2026-02-27,5.0,121,4b54c2b21d,positive,cooking performance,"The reviewer is very satisfied with the air fryer's cooking performance, finding it to be healthier and still delivering crispy textures.",True,,v1,llama3.2
-Ninja,Ninja Air Fryer,2026-02-27,5.0,18,21ddf672a3,positive,cleaning performance,Easy to clean and cooks well with different settings,True,,v1,llama3.2
-Ninja,Ninja Portable Blender,2025-11-27,1.0,151,a462e27111,negative,battery,"The product's battery life is poor, causing it to malfunction and not hold a charge, leading to a disappointing experience.",True,,v1,llama3.2
-Ninja,Ninja Portable Blender,2024-11-27,1.0,69,f7588a6a5e,negative,value for money,"The product is not worth the money, it stopped working after a month and is now flashing red despite being full charged.",True,,v1,llama3.2
-Ninja,Ninja Portable Blender,2026-01-27,1.0,25,8681d9e0c3,negative,battery,Slow charging and issues with frozen fruit getting stuck,True,,v1,llama3.2
-Ninja,Ninja Portable Blender,2024-11-27,1.0,16,285a2e55a5,negative,cooking performance,The reviewer regrets buying the Ninja blender and prefers Blendjet.,True,,v1,llama3.2
-Ninja,Ninja Portable Blender,2025-11-27,1.0,205,2ea2ab2ba5,negative,durability/defects,"The product failed after a month and had poor performance, making it unreliable and poorly designed.",True,,v1,llama3.2
-Ninja,Ninja Portable Blender,2024-11-27,1.0,159,f4b9b52831,negative,value for money,"The reviewer was disappointed with the product's performance and quality, leading them to purchase a cheaper alternative from Amazon.",True,,v1,llama3.2
-Ninja,Ninja Portable Blender,2024-11-27,1.0,84,387840845b,negative,cooking performance,Struggled to blend frozen ingredients and didn't meet advertised battery life,True,,v1,llama3.2
-Ninja,Ninja Portable Blender,2025-11-27,1.0,174,a65b3541f4,negative,customer service,"Customer had issues with the product's functionality and was denied an exchange at Best Buy, leading to a negative experience.",True,,v1,llama3.2
-Ninja,Ninja Portable Blender,2024-11-27,1.0,90,4617a6c710,negative,durability/defects,"The Ninja Blast portable blender has issues with holding a charge and blending, causing it to jam and not perform as expected.",True,,v1,llama3.2
-Ninja,Ninja Portable Blender,2024-11-27,1.0,65,8293019c38,negative,battery,The product's battery life is poor and the customer had a difficult time getting it fixed.,True,,v1,llama3.2
-Ninja,Ninja Portable Blender,2024-11-27,1.0,53,b394e04c98,negative,battery,"The battery life of this product is very poor, lasting only 30 seconds per use.",True,,v1,llama3.2
-Ninja,Ninja Portable Blender,2025-12-27,2.0,207,4ca5fa7536,negative,cooking performance,"The reviewer was disappointed with the blender's performance, citing struggles with blending frozen fruit and ice, and requiring pre-blending and extra effort to achieve a smooth result.",True,,v1,llama3.2
-Ninja,Ninja Portable Blender,2025-11-27,2.0,95,742fe765c6,negative,durability/defects,"The product stopped working after 7 months and had structural issues with rust, despite some positive aspects like good mixing power and battery life.",True,,v1,llama3.2
-Ninja,Ninja Portable Blender,2026-11-23,2.0,27,99f33d758e,negative,blending performance,"Won't blend frozen fruit or solid foods, returning it",False,,v1,llama3.2
-Ninja,Ninja Portable Blender,2023-11-27,2.0,113,21b94d8fdb,negative,durability/defects,Blender has a recurring issue with dying when not plugged in and not holding a charge,True,,v1,llama3.2
-Ninja,Ninja Portable Blender,2024-11-27,2.0,68,ffdf077364,negative,cooking performance,"Product struggles with ice handling, leading to disappointing performance and abandonment of its intended use.",True,,v1,llama3.2
-Ninja,Ninja Portable Blender,2025-11-27,2.0,49,b98c6ee10a,negative,durability/defects,"Appliance stopped working after 3 months, even with minimal use, due to a jammed blade.",True,,v1,llama3.2
-Ninja,Ninja Portable Blender,2025-11-27,2.0,30,72dce047f2,negative,design/size,"Difficult to clean due to design flaws, particularly with water contacting the charge port.",True,,v1,llama3.2
-Ninja,Ninja Portable Blender,2025-11-27,2.0,12,8ef1fa695e,negative,cleaning performance,Does not perform well with frozen fruit,True,,v1,llama3.2
-Ninja,Ninja Portable Blender,2024-11-27,2.0,22,c622c52c1d,negative,cleaning performance,Not powerful and battery drains fast,True,,v1,llama3.2
-Ninja,Ninja Portable Blender,2025-11-27,4.0,48,bd66599d1a,positive,ease of use,Convenient for making smoothies at home,True,,v1,llama3.2
-Ninja,Ninja Portable Blender,2025-11-27,4.0,43,c87bb22059,mixed,battery,"The Ninja Blast is a great replacement for a shaker cup, but the battery life is a concern due to safety restrictions on simultaneous charging and use.",True,,v1,llama3.2
-Ninja,Ninja Portable Blender,2023-11-27,4.0,982,12accb666f,positive,value for money,"The reviewer finds the blender to be a great option for single-person use, offering portability and ease of use, but notes that its utility is limited by its small size and lack of preset blending options.",True,,v1,llama3.2
-Ninja,Ninja Portable Blender,2026-02-27,4.0,46,5d5a1286d7,positive,design/size,"The reviewer likes the design and size of the Ninja portable blender, finding it suitable for travel and easy to use.",True,,v1,llama3.2
-Ninja,Ninja Portable Blender,2026-06-27,4.0,41,58922455cb,positive,ease of use,"The blender is easy to operate and clean, with clear instructions and good performance.",True,,v1,llama3.2
-Ninja,Ninja Portable Blender,2023-11-27,4.0,208,648815cc8f,positive,design/size,"The blender has a unique design with an open-ended cup, which can be a drawback, but the reviewer is overall happy with its performance and ease of use.",True,,v1,llama3.2
-Ninja,Ninja Portable Blender,2026-07-27,4.0,60,2dfd0ee355,positive,cooking performance,Works well for blending protein shakes with minimal issues,True,,v1,llama3.2
-Ninja,Ninja Portable Blender,2025-11-27,4.0,54,b26848d2b2,mixed,design/size,"The product is compact and powerful, but has some drawbacks, such as the container being difficult to remove and the pricing being slightly high.",True,,v1,llama3.2
-Ninja,Ninja Portable Blender,2025-11-27,3.0,31,0aba27de1f,positive,design/size,"The blender's color was a good match for the customer's preference, even if the color they expected was not exactly what they got.",True,,v1,llama3.2
-Ninja,Ninja Portable Blender,2024-11-27,3.0,39,4c687ace35,negative,cooking performance,Failed to blend frozen fruit with milk as advertised,True,,v1,llama3.2
-Ninja,Ninja Portable Blender,2023-11-27,3.0,355,7bb5916771,negative,durability/defects,"The reviewer was disappointed with the Ninja Blast Portable Blender due to its limited capacity, lack of vessel cap and blade cover, and sharp blade that requires caution when handling.",True,,v1,llama3.2
-Ninja,Ninja Portable Blender,2024-11-27,3.0,90,d07da67372,negative,battery,"The blender's battery life is extremely short, making it unusable after only a few uses.",True,,v1,llama3.2
-Ninja,Ninja Portable Blender,2026-05-27,3.0,87,65d272953d,negative,durability/defects,"Stopped working after 2 years, despite being used moderately, and feels like it should have lasted longer.",True,,v1,llama3.2
-Ninja,Ninja Portable Blender,2026-05-27,3.0,20,61e50c9a45,mixed,value for money,"The product's power doesn't match its worth, but it's suitable for carrying outside.",True,,v1,llama3.2
-Ninja,Ninja Portable Blender,2024-11-27,3.0,86,92c25b4d6a,negative,battery,"The battery has poor charging speed and doesn't last long, causing inconvenience in use.",True,,v1,llama3.2
-Ninja,Ninja Portable Blender,2025-11-27,3.0,48,509d0db3e0,mixed,battery,"The reviewer finds the product enjoyable but has concerns about the battery life, which they consider mediocre.",True,,v1,llama3.2
-Ninja,Ninja Portable Blender,2024-11-27,3.0,14,74140a4726,positive,ease of use,The product is easy to use and gets the job done.,True,,v1,llama3.2
-Ninja,Ninja Portable Blender,2024-11-27,3.0,68,9d337ce134,positive,cooking performance,"The blender has some issues with blending ice and fruit, but the reviewer loves its convenience and performance for making smoothies.",True,,v1,llama3.2
-Ninja,Ninja Portable Blender,2025-11-27,3.0,80,6e2836e145,negative,cooking performance,The blender is not powerful enough and requires a full charge to achieve good blending results.,True,,v1,llama3.2
-Ninja,Ninja Portable Blender,2026-01-27,5.0,74,7dec8b23af,positive,battery,"The reviewer is extremely satisfied with the product's battery life and performance, but has a minor complaint about the lack of a strap.",True,,v1,llama3.2
-Ninja,Ninja Portable Blender,2026-02-27,5.0,23,ddd0c82bb4,positive,ease of use,"Easy to use and charge, perfect for quick smoothies on the go.",True,,v1,llama3.2
-Ninja,Ninja Portable Blender,2024-11-27,5.0,27,d2f2f55f73,positive,cooking performance,Strong and powerful blender that blends everything well.,True,,v1,llama3.2
-Ninja,Ninja Portable Blender,2025-11-27,5.0,49,8b72276b49,positive,portability/travel,Works well for traveling and making smoothies and sauces,False,,v1,llama3.2
-Ninja,Ninja Portable Blender,2024-11-27,5.0,52,cb3423bcfa,positive,value for money,The portable blender has been very helpful for the reviewer's outdoor activities and has exceeded their expectations.,True,,v1,llama3.2
-Ninja,Ninja Portable Blender,2024-11-27,5.0,40,6c2251b39b,positive,ease of use,"Easy to use and recharge, makes breakfast perfect",True,,v1,llama3.2
-Ninja,Ninja Portable Blender,2025-11-27,5.0,46,19e3de7efa,positive,design/size,"The reviewer is very satisfied with the product, praising its ease of use and portability.",True,,v1,llama3.2
-Ninja,Ninja Portable Blender,2024-11-27,5.0,22,dccd8b0ddc,positive,noise,The blender is quiet and powerful.,True,,v1,llama3.2
-Ninja,Ninja Portable Blender,2025-11-27,5.0,51,52279dcdaa,positive,design/size,"The blender is easy to hold and travel with, but has some limitations with TSA regulations.",True,,v1,llama3.2
-Ninja,Ninja Portable Blender,2023-11-27,5.0,15,e3d890c97b,positive,ease of use,Easy to use and convenient,True,,v1,llama3.2
-Ninja,Ninja Portable Blender,2024-11-27,5.0,42,522d59d942,positive,design/size,"The product is convenient and easy to use, making it a great addition to the user's daily life.",True,,v1,llama3.2
-Ninja,Ninja Portable Blender,2025-11-27,5.0,31,deaf71bc87,positive,value for money,"The reviewer is very satisfied with their purchase, finding it convenient and of high quality.",True,,v1,llama3.2
-Ninja,Ninja Portable Blender,2024-11-27,5.0,44,3b5aa85d69,positive,ease of use,"Easy to use and clean, convenient for quick meals and charging",True,,v1,llama3.2
-Ninja,Ninja Portable Blender,2025-11-27,5.0,19,9903acacb6,positive,customer service,Customer expresses appreciation for the store's availability of products and positive experience with the store itself.,True,,v1,llama3.2
-Ninja,Ninja Portable Blender,2025-11-27,5.0,26,639fd09665,positive,ease of use,Easy to use and portable,True,,v1,llama3.2
-Shark,Shark CryoGlow Face Mask,2025-11-27,1.0,53,0ef3ecfa4e,negative,battery,The product has a weak battery and feels clunky to wear.,True,,v1,llama3.2
-Shark,Shark CryoGlow Face Mask,2026-10-27,1.0,17,e662075720,negative,durability/defects,Product was used before it was even received,True,,v1,llama3.2
-Shark,Shark CryoGlow Face Mask,2026-08-27,1.0,18,17518889ff,negative,durability/defects,Eye cooling feature caused permanent raised marks on face after few uses.,True,,v1,llama3.2
-Shark,Shark CryoGlow Face Mask,2025-12-27,1.0,32,cba40d47fa,negative,value for money,"Stopped working after 4 uses, considering the price, not justified",True,,v1,llama3.2
-Shark,Shark CryoGlow Face Mask,2025-11-27,2.0,552,7c65f9ae73,negative,other,"The reviewer was disappointed with the product's ability to reduce aging lines on his face, citing no visible results after 4 weeks of use.",True,,v1,llama3.2
-Shark,Shark CryoGlow Face Mask,2025-11-27,2.0,63,2ee4476a0d,negative,value for money,"Not impressed with the product's performance and found it not worth the purchase, returning it.",True,,v1,llama3.2
-Shark,Shark CryoGlow Face Mask,2025-11-27,2.0,492,293bd8cca8,negative,value for money,"The reviewer was disappointed with the product's inability to deliver on its promised benefits, despite its premium build and design.",True,,v1,llama3.2
-Shark,Shark CryoGlow Face Mask,2025-11-27,3.0,320,0c4b45bead,mixed,other,"The reviewer has seen some improvement in wrinkle reduction, but is waiting to see how long-term the results are and has some concerns about the product's design and functionality.",True,,v1,llama3.2
-Shark,Shark CryoGlow Face Mask,2025-11-27,3.0,126,8df61a4f68,negative,design/size,"Disappointed with the product's cooling feature and effectiveness, considering the price.",True,,v1,llama3.2
-Shark,Shark CryoGlow Face Mask,2025-11-27,3.0,28,cc1be8d3f6,negative,battery,The product has a poor charge life and doesn't perform well in terms of cooling effect.,True,,v1,llama3.2
-Shark,Shark CryoGlow Face Mask,2025-12-27,3.0,16,9c990c4b99,mixed,cooking performance,"No noticeable improvement in cooking performance, but still using it",True,,v1,llama3.2
-Shark,Shark CryoGlow Face Mask,2025-11-27,3.0,17,8358b384e5,negative,design/size,Not suitable for my needs due to its bulkiness and limited coverage area.,True,,v1,llama3.2
-Shark,Shark CryoGlow Face Mask,2025-11-29,4.0,472,28bd0cdba3,negative,design/size,"The reviewer found the mask to be heavy and poorly fitting, which affected its performance and user experience.",True,,v1,llama3.2
-Shark,Shark CryoGlow Face Mask,2025-11-29,4.0,803,2286ceb3be,positive,value for money,"The reviewer is very satisfied with the Shark CryoGlow Under-Eye Co. and finds it to be a solid product that delivers on its promises, providing relaxation and a noticeable difference in their under-eye area.",True,,v1,llama3.2
-Shark,Shark CryoGlow Face Mask,,4.0,507,3ca5e37b5d,positive,design/size,"The reviewer praises the mask's user-friendly design, adjustable straps, and wireless functionality, making it a standout product in the market.",True,,v1,llama3.2
-Shark,Shark CryoGlow Face Mask,2025-11-29,4.0,374,03a20bcd87,mixed,battery life,"The reviewer is satisfied with the product's features, size, and cooling effect, but unhappy with the short battery life.",False,,v1,llama3.2
-Shark,Shark CryoGlow Face Mask,2025-11-29,4.0,938,8df81f4d2b,positive,design/size,"The reviewer is very satisfied with the design and size of the Shark CryoGlow Mask, which they find easy to use and comfortable to wear.",True,,v1,llama3.2
-Shark,Shark CryoGlow Face Mask,2025-11-29,4.0,239,f63905e190,mixed,other,"The reviewer finds the product to be easy to use, but notes that it doesn't have a significant impact on their skin, and that they would have liked more guidance on how to use it effectively.",True,,v1,llama3.2
-Shark,Shark CryoGlow Face Mask,2025-11-29,4.0,78,ebd2c5ac17,positive,ease of use,"Easy to fit and use, with convenient features like adjustable cooling and solo use options.",True,,v1,llama3.2
-Shark,Shark CryoGlow Face Mask,2025-11-29,4.0,142,0e32771922,positive,value for money,"The reviewer is pleased with the product's build quality, light quality, and ease of use, but notes some drawbacks such as poor battery life and noise, which they consider minor.",True,,v1,llama3.2
-Shark,Shark CryoGlow Face Mask,2025-11-29,4.0,56,e3856ad8f6,positive,design/size,The reviewer finds the product bulky but considers it worth it.,True,,v1,llama3.2
-Shark,Shark CryoGlow Face Mask,2026-11-22,4.0,37,c420d84b5c,positive,other,The device has improved the reviewer's acne-prone skin,True,,v1,llama3.2
-Shark,Shark CryoGlow Face Mask,2026-07-29,4.0,22,664d6976a1,positive,design/size,Excited to see the benefits of the product after a few weeks of use.,True,,v1,llama3.2
-Shark,Shark CryoGlow Face Mask,2025-11-29,4.0,26,1d40209d66,negative,value for money,The product is not worth the price and has frequent charging issues.,True,,v1,llama3.2
-Shark,Shark CryoGlow Face Mask,2026-07-29,5.0,95,a3c8f9b47b,positive,design/size,"The reviewer enjoys the product, finding it convenient and relaxing, with positive effects on their skin.",True,,v1,llama3.2
-Shark,Shark CryoGlow Face Mask,2025-11-29,5.0,61,4b24d6b8bd,positive,customer service,"The reviewer recommends the product as a great gift for his wife, implying excellent customer service.",True,,v1,llama3.2
-Shark,Shark CryoGlow Face Mask,2026-02-28,5.0,18,d483128b5f,positive,design/size,"Easy to use and feels great, great results.",True,,v1,llama3.2
-Shark,Shark CryoGlow Face Mask,2026-02-28,5.0,57,ee69ae8fc2,positive,design/size,"The reviewer loves the CryoGlow LED Mask from Shark, citing its features and benefits for their skin care routine.",True,,v1,llama3.2
-Shark,Shark CryoGlow Face Mask,2026-09-29,5.0,9,dc4ed2dbbc,positive,value for money,The product exceeded expectations and is a game-changer.,True,,v1,llama3.2
-Shark,Shark CryoGlow Face Mask,2025-11-29,5.0,73,8e7e53abd0,positive,design/size,"The reviewer loves their cryoglow led mask, finding it lightweight and easy to use while watching TV or doing other activities.",True,,v1,llama3.2
-Shark,Shark CryoGlow Face Mask,2026-07-29,5.0,13,cfe7fa4733,positive,ease of use,Easy to use for daily routines,True,,v1,llama3.2
-Shark,Shark CryoGlow Face Mask,2025-11-29,5.0,47,377e2af8d4,positive,value for money,The product offers great skincare results at a reasonable price and is practical for daily use and travel.,True,,v1,llama3.2
-Shark,Shark CryoGlow Face Mask,2026-10-29,5.0,29,ffeb40eec9,positive,design/size,The reviewer loves the product and its ability to provide a few minutes of me time before bed.,True,,v1,llama3.2
-Shark,Shark CryoGlow Face Mask,2026-02-28,5.0,20,cdba3836fd,positive,design/size,Relaxing self-care experience with comfortable and breathable design.,True,,v1,llama3.2
-Shark,Shark CryoGlow Face Mask,2026-02-28,5.0,18,8a9027a693,positive,cooking performance,"Reviews the appliance's performance in cooking, noting a noticeable difference after one week of use.",True,,v1,llama3.2
-Shark,Shark CryoGlow Face Mask,2026-05-29,5.0,53,b0ea28f8e2,positive,value for money,"The reviewer highly recommends the product, citing its effectiveness in anti-aging and its value for the price.",True,,v1,llama3.2
-Shark,Shark CryoGlow Face Mask,2026-07-29,5.0,30,ccf045db79,negative,other,Product did not help with acne and requires constant use to see results,True,,v1,llama3.2
-Shark,Shark CryoGlow Face Mask,2025-11-29,5.0,14,4b837cc499,positive,cooking performance,Highly effective,True,,v1,llama3.2
-Shark,Shark CryoGlow Face Mask,2025-11-29,5.0,15,58fd3b4962,positive,value for money,The reviewer finds the product to be good and plans to give it as a gift.,True,,v1,llama3.2
-Shark,Shark CryoGlow Face Mask,2025-11-29,5.0,16,8c851e5c31,positive,cleaning performance,Improved skin appearance and felt cleaner after using the Shark cryoGlow,True,,v1,llama3.2
-Shark,Shark CryoGlow Face Mask,2025-11-29,5.0,13,20e38cd255,positive,design/size,The reviewer loves the product and finds it amazing.,True,,v1,llama3.2
-Shark,Shark CryoGlow Face Mask,2025-11-29,5.0,49,fb5ed9801f,positive,design/size,Received compliments on improved appearance after using the product,True,,v1,llama3.2
+﻿review_id,brand,product,date,rating,word_count,sentiment,theme,summary,valid_label,error,prompt_version,model
+280e2c796b,Ninja,Ninja Air Fryer,2026-09-27,1.0,78,negative,durability/defects,"Poor design, difficult to keep clean, and unreliable cooking performance.",True,,v2,llama3.2
+a64a574df9,Ninja,Ninja Air Fryer,2025-12-27,1.0,111,negative,durability/defects,"Timer doesn't work correctly, even after following instructions.",True,,v2,llama3.2
+8fe781cc40,Ninja,Ninja Air Fryer,2026-07-27,1.0,63,negative,design/size,"Feels like a broiler, not upgraded as expected.",True,,v2,llama3.2
+c1ab9c5eca,Ninja,Ninja Air Fryer,2025-11-27,1.0,35,negative,durability/defects,Fryer basket sinks to the bottom when adding frozen fries.,True,,v2,llama3.2
+a7b96cd650,Ninja,Ninja Air Fryer,2026-07-27,1.0,37,negative,durability/defects,"Product broke, screen and handle are flimsy.",True,,v2,llama3.2
+9793fe9451,Ninja,Ninja Air Fryer,2025-11-27,1.0,27,negative,customer service/retailer,Poor customer service and delivery issues with Best Buy.,True,,v2,llama3.2
+531593d6b5,Ninja,Ninja Air Fryer,2026-05-27,,167,negative,durability/defects,"Stopped working within two weeks, had other issues with size and design.",True,,v2,llama3.2
+b8eb310e4f,Ninja,Ninja Air Fryer,2024-11-27,2.0,16,negative,safety,Produces heavy smoke that sets off the smoke alarm.,True,,v2,llama3.2
+d396aa09e0,Ninja,Ninja Air Fryer,2025-11-27,2.0,30,negative,safety,Produces heavy smoke that sets off the smoke alarm.,True,,v2,llama3.2
+e5e774512d,Ninja,Ninja Air Fryer,2025-11-27,3.0,25,negative,noise,Very loud,True,,v2,llama3.2
+b45a5707df,Ninja,Ninja Air Fryer,2024-11-27,3.0,22,negative,design/size,Received with cosmetic spots despite being new.,True,,v2,llama3.2
+d83e8b5fbd,Ninja,Ninja Air Fryer,2026-05-27,3.0,218,positive,performance/results,Cooks food well and crisps frozen foods effectively.,True,,v2,llama3.2
+2cb1853a9f,Ninja,Ninja Air Fryer,2026-02-27,3.0,35,negative,safety,Produces heavy smoke that sets off the smoke alarm.,True,,v2,llama3.2
+300d0c8db0,Ninja,Ninja Air Fryer,2026-11-13,3.0,35,negative,performance/results,"Disappointing performance, potatoes took longer than expected to cook.",True,,v2,llama3.2
+0c5ac6459f,Ninja,Ninja Air Fryer,2026-11-06,3.0,27,mixed,ease of use,"Easy to clean and temperature control is great, but it runs very loud.",True,,v2,llama3.2
+8562574e40,Ninja,Ninja Air Fryer,2025-11-27,3.0,60,mixed,design/size,Too loud.,True,,v2,llama3.2
+d272efd48d,Ninja,Ninja Air Fryer,2025-11-27,3.0,21,positive,other,Manages to cook French fries successfully despite unclear instructions.,True,,v2,llama3.2
+37123bb995,Ninja,Ninja Air Fryer,2025-11-27,3.0,41,mixed,durability/defects,Received refurbished product with minor scuffs and wear.,True,,v2,llama3.2
+b71c9cbbbf,Ninja,Ninja Air Fryer,2025-11-27,3.0,17,negative,safety,Produces heavy smoke that sets off the smoke alarm.,True,,v2,llama3.2
+bea93a7aad,Ninja,Ninja Air Fryer,2024-11-27,3.0,21,negative,durability/defects,Stopped working after 2 weeks.,True,,v2,llama3.2
+dd9cf3bf86,Ninja,Ninja Air Fryer,2026-05-27,4.0,31,positive,design/size,The product is very good and has helped me prepare delicious meals at home.,True,,v2,llama3.2
+470365ad0c,Ninja,Ninja Air Fryer,2024-11-27,4.0,240,positive,design/size,"Compact and lightweight, perfect for daily use.",True,,v2,llama3.2
+fae371bca8,Ninja,Ninja Air Fryer,2026-02-27,4.0,15,positive,design/size,Perfect pic for an air fryer.,True,,v2,llama3.2
+650a3e0a38,Ninja,Ninja Air Fryer,2026-07-27,4.0,21,positive,ease of use,Easy to use and clean.,True,,v2,llama3.2
+60b8668aa7,Ninja,Ninja Air Fryer,2025-11-27,4.0,30,positive,design/size,It’s bigger than it looks!,True,,v2,llama3.2
+81b428b6c4,Ninja,Ninja Air Fryer,2025-11-27,4.0,53,positive,ease of use,"Easy to use and clean, meets expectations.",True,,v2,llama3.2
+bf3a48120c,Ninja,Ninja Air Fryer,2026-01-27,4.0,21,positive,design/size,Easy to use and healthy frying,True,,v2,llama3.2
+1f9a2deda8,Ninja,Ninja Air Fryer,2025-11-27,4.0,43,positive,ease of use,"Easy to use and clean, a good purchase.",True,,v2,llama3.2
+8358603a6e,Ninja,Ninja Air Fryer,2024-11-27,4.0,67,positive,design/size,Fits a ton of food and has the extra crispy mode.,True,,v2,llama3.2
+b44951d4f0,Ninja,Ninja Air Fryer,2025-11-27,4.0,39,positive,ease of use,"Works pretty great, only thing is it gets pretty hot on the outside compared to my last one",True,,v2,llama3.2
+2e3d213ec1,Ninja,Ninja Air Fryer,2025-11-27,4.0,16,positive,design/size,Very versatile and easy to use.,True,,v2,llama3.2
+88122d8d09,Ninja,Ninja Air Fryer,2025-11-27,4.0,41,positive,ease of use,Easy to clean and use.,True,,v2,llama3.2
+4a235da604,Ninja,Ninja Air Fryer,2026-01-27,4.0,13,positive,value for money,"Good item at a better price, good quality, easy to use.",True,,v2,llama3.2
+6aa8e1c6cd,Ninja,Ninja Air Fryer,2026-01-27,4.0,12,positive,design/size,Nice machine.,True,,v2,llama3.2
+bc91de43ad,Ninja,Ninja Air Fryer,2026-05-27,4.0,40,positive,ease of use,Easy to use air fryer.,True,,v2,llama3.2
+eae95b234b,Ninja,Ninja Air Fryer,2024-11-27,4.0,37,mixed,performance/results,Works great but the battery dies fast.,True,,v2,llama3.2
+ca9cab170f,Ninja,Ninja Air Fryer,2024-11-27,4.0,39,positive,ease of use,Easy to clean and enjoy cooking with.,True,,v2,llama3.2
+ab7ee9b3b6,Ninja,Ninja Air Fryer,2026-03-27,4.0,31,mixed,value for money,"Works well, but not worth full price.",True,,v2,llama3.2
+e00da8254d,Ninja,Ninja Air Fryer,2025-11-27,4.0,12,positive,ease of use,Easy to use and great quality.,True,,v2,llama3.2
+f61fec961f,Ninja,Ninja Air Fryer,2026-05-27,4.0,16,positive,design/size,"Great features, food turns out well.",True,,v2,llama3.2
+7d53b3c644,Ninja,Ninja Air Fryer,2026-06-27,5.0,175,positive,performance/results,"Delivers amazing results, exceeding expectations.",True,,v2,llama3.2
+d5aa2f946a,Ninja,Ninja Air Fryer,2026-02-27,5.0,139,positive,performance/results,"Cooks evenly and quickly, great for busy people.",True,,v2,llama3.2
+c8cba6d664,Ninja,Ninja Air Fryer,2026-02-27,5.0,379,positive,ease of use,Easy to use and maintain.,True,,v2,llama3.2
+763f1c542f,Ninja,Ninja Air Fryer,2026-05-27,5.0,26,positive,ease of use,Easy to use and clean.,True,,v2,llama3.2
+0e6332f590,Ninja,Ninja Air Fryer,2025-11-27,5.0,38,positive,ease of use,Easy to use and makes cooking faster and with less oil.,True,,v2,llama3.2
+b3ceb64f8b,Ninja,Ninja Air Fryer,2025-11-27,5.0,71,positive,design/size,Cooks perfectly and has plenty of space.,True,,v2,llama3.2
+4b54c2b21d,Ninja,Ninja Air Fryer,2026-02-27,5.0,121,positive,performance/results,Cooks everything well and is easy to use.,True,,v2,llama3.2
+21ddf672a3,Ninja,Ninja Air Fryer,2026-02-27,5.0,18,positive,ease of use,Easy to clean and cooks various dishes to perfection with different settings,True,,v2,llama3.2
+a462e27111,Ninja,Ninja Portable Blender,2025-11-27,1.0,151,negative,battery/charging,"Product fails to hold charge, resulting in frequent failures while traveling.",True,,v2,llama3.2
+f7588a6a5e,Ninja,Ninja Portable Blender,2024-11-27,1.0,69,negative,value for money,"Not worth the money, stopped working after a month.",True,,v2,llama3.2
+8681d9e0c3,Ninja,Ninja Portable Blender,2026-01-27,1.0,25,negative,performance/results,"Blends semi-soft fruits, but struggles with larger items and takes too long to charge.",True,,v2,llama3.2
+285a2e55a5,Ninja,Ninja Portable Blender,2024-11-27,1.0,16,negative,value for money,Regrets buying it,True,,v2,llama3.2
+2ea2ab2ba5,Ninja,Ninja Portable Blender,2025-11-27,1.0,205,negative,durability/defects,"Completely failed after a month, with poor customer service and performance issues.",True,,v2,llama3.2
+f4b9b52831,Ninja,Ninja Portable Blender,2024-11-27,1.0,159,negative,durability/defects,"Not living up to expectations, multiple issues with performance and reliability.",True,,v2,llama3.2
+387840845b,Ninja,Ninja Portable Blender,2024-11-27,1.0,84,negative,performance/results,Struggles to blend frozen ingredients and doesn't meet advertised capacity.,True,,v2,llama3.2
+a65b3541f4,Ninja,Ninja Portable Blender,2025-11-27,1.0,174,negative,value for money,Angry about purchase and denied exchange,True,,v2,llama3.2
+4617a6c710,Ninja,Ninja Portable Blender,2024-11-27,1.0,90,negative,durability/defects,Does not hold a charge or blend frozen fruit properly.,True,,v2,llama3.2
+8293019c38,Ninja,Ninja Portable Blender,2024-11-27,1.0,65,negative,durability/defects,Battery won't hold a charge after only three months of use.,True,,v2,llama3.2
+b394e04c98,Ninja,Ninja Portable Blender,2024-11-27,1.0,53,negative,battery/charging,"Battery life is awful, doesn't hold any charge.",True,,v2,llama3.2
+4ca5fa7536,Ninja,Ninja Portable Blender,2025-12-27,2.0,207,negative,performance/results,"Does not blend well, requires pre-blending and extra effort.",True,,v2,llama3.2
+742fe765c6,Ninja,Ninja Portable Blender,2025-11-27,2.0,95,negative,durability/defects,Stopped working after 7 months and had to replace parts due to rust.,True,,v2,llama3.2
+99f33d758e,Ninja,Ninja Portable Blender,2026-11-23,2.0,27,negative,durability/defects,Won't blend frozen fruit and seems to malfunction.,True,,v2,llama3.2
+21b94d8fdb,Ninja,Ninja Portable Blender,2023-11-27,2.0,113,negative,durability/defects,Product doesn't work properly even after charging.,True,,v2,llama3.2
+ffdf077364,Ninja,Ninja Portable Blender,2024-11-27,2.0,68,negative,performance/results,Cannot handle ice well and requires shaking to dislodge ice cubes.,True,,v2,llama3.2
+b98c6ee10a,Ninja,Ninja Portable Blender,2025-11-27,2.0,49,negative,durability/defects,"Stopped working after 3 months, jammed blade issue",True,,v2,llama3.2
+72dce047f2,Ninja,Ninja Portable Blender,2025-11-27,2.0,30,mixed,design/size,Difficult to clean due to design flaws.,True,,v2,llama3.2
+8ef1fa695e,Ninja,Ninja Portable Blender,2025-11-27,2.0,12,mixed,performance/results,"Works well for simple protein shakes, but struggles with frozen fruit.",True,,v2,llama3.2
+c622c52c1d,Ninja,Ninja Portable Blender,2024-11-27,2.0,22,negative,durability/defects,Not powerful and battery drains fast.,True,,v2,llama3.2
+bd66599d1a,Ninja,Ninja Portable Blender,2025-11-27,4.0,48,positive,ease of use,Convenient for breakfast smoothies.,True,,v2,llama3.2
+c87bb22059,Ninja,Ninja Portable Blender,2025-11-27,4.0,43,mixed,battery/charging,Works great but the battery dies fast.,True,,v2,llama3.2
+12accb666f,Ninja,Ninja Portable Blender,2023-11-27,4.0,982,positive,design/size,"Works well, but limited use case due to size.",True,,v2,llama3.2
+5d5a1286d7,Ninja,Ninja Portable Blender,2026-02-27,4.0,46,positive,portability,Works well while traveling.,True,,v2,llama3.2
+58922455cb,Ninja,Ninja Portable Blender,2026-06-27,4.0,41,mixed,ease of use,"Easy to operate, but the battery could use an upgrade.",True,,v2,llama3.2
+648815cc8f,Ninja,Ninja Portable Blender,2023-11-27,4.0,208,positive,ease of use,"Easy to use and clean, with a comfortable handle.",True,,v2,llama3.2
+2dfd0ee355,Ninja,Ninja Portable Blender,2026-07-27,4.0,60,positive,performance/results,Blends well and works as expected.,True,,v2,llama3.2
+b26848d2b2,Ninja,Ninja Portable Blender,2025-11-27,4.0,54,mixed,design/size,"Easy to use, compact, and powerful, but the container is not detachable.",True,,v2,llama3.2
+0aba27de1f,Ninja,Ninja Portable Blender,2025-11-27,3.0,31,positive,design/size,Color is right for me.,True,,v2,llama3.2
+4c687ace35,Ninja,Ninja Portable Blender,2024-11-27,3.0,39,negative,performance/results,"Does not perform as advertised, stalling after short use.",True,,v2,llama3.2
+7bb5916771,Ninja,Ninja Portable Blender,2023-11-27,3.0,355,negative,design/size,Does not meet expectations due to capacity limitations and missing accessories.,True,,v2,llama3.2
+d07da67372,Ninja,Ninja Portable Blender,2024-11-27,3.0,90,negative,battery/charging,"Battery life is very short, even when plugged in.",True,,v2,llama3.2
+65d272953d,Ninja,Ninja Portable Blender,2026-05-27,3.0,87,negative,durability/defects,"Stopped working after two years, despite being used regularly.",True,,v2,llama3.2
+61e50c9a45,Ninja,Ninja Portable Blender,2026-05-27,3.0,20,mixed,value for money,Power doesn't match the product's worth.,True,,v2,llama3.2
+92c25b4d6a,Ninja,Ninja Portable Blender,2024-11-27,3.0,86,mixed,battery/charging,"The machine works great but the battery life is poor, requiring frequent recharging.",True,,v2,llama3.2
+509d0db3e0,Ninja,Ninja Portable Blender,2025-11-27,3.0,48,mixed,battery/charging,"Battery life could be better, but overall it's enjoyable.",True,,v2,llama3.2
+74140a4726,Ninja,Ninja Portable Blender,2024-11-27,3.0,14,positive,other,Works well and is easy to use.,True,,v2,llama3.2
+9d337ce134,Ninja,Ninja Portable Blender,2024-11-27,3.0,68,mixed,performance/results,"Blends well, but has issues with ice and fruit blending.",True,,v2,llama3.2
+6e2836e145,Ninja,Ninja Portable Blender,2025-11-27,3.0,80,mixed,performance/results,"Not powerful enough, blending quality depends on battery charge.",True,,v2,llama3.2
+7dec8b23af,Ninja,Ninja Portable Blender,2026-01-27,5.0,74,positive,design/size,"Lacks a handle, but is powerful and quiet with excellent battery life.",True,,v2,llama3.2
+ddd0c82bb4,Ninja,Ninja Portable Blender,2026-02-27,5.0,23,positive,performance/results,Blends smoothly and works well for quick smoothies on the go.,True,,v2,llama3.2
+d2f2f55f73,Ninja,Ninja Portable Blender,2024-11-27,5.0,27,positive,performance/results,Blends everything well and is strong and powerful.,True,,v2,llama3.2
+8b72276b49,Ninja,Ninja Portable Blender,2025-11-27,5.0,49,positive,portability,"Very portable and strong, great for traveling.",True,,v2,llama3.2
+cb3423bcfa,Ninja,Ninja Portable Blender,2024-11-27,5.0,52,positive,portability,Portable machine is amazing for outdoor activities.,True,,v2,llama3.2
+6c2251b39b,Ninja,Ninja Portable Blender,2024-11-27,5.0,40,positive,ease of use,Easy to use and recharge.,True,,v2,llama3.2
+19e3de7efa,Ninja,Ninja Portable Blender,2025-11-27,5.0,46,positive,ease of use,Easy to operate and use.,True,,v2,llama3.2
+dccd8b0ddc,Ninja,Ninja Portable Blender,2024-11-27,5.0,22,positive,performance/results,Blends well and is quiet.,True,,v2,llama3.2
+52279dcdaa,Ninja,Ninja Portable Blender,2025-11-27,5.0,51,positive,performance/results,Crushes ice and makes good Frappuccinos and shakes.,True,,v2,llama3.2
+e3d890c97b,Ninja,Ninja Portable Blender,2023-11-27,5.0,15,positive,ease of use,Easy to use and very convenient.,True,,v2,llama3.2
+522d59d942,Ninja,Ninja Portable Blender,2024-11-27,5.0,42,positive,performance/results,"Works great, very practical, and convenient.",True,,v2,llama3.2
+deaf71bc87,Ninja,Ninja Portable Blender,2025-11-27,5.0,31,positive,value for money,Money well spent,True,,v2,llama3.2
+3b5aa85d69,Ninja,Ninja Portable Blender,2024-11-27,5.0,44,positive,ease of use,"Easy to use and clean, charges quickly",True,,v2,llama3.2
+9903acacb6,Ninja,Ninja Portable Blender,2025-11-27,5.0,19,positive,value for money,Great value for the price.,True,,v2,llama3.2
+639fd09665,Ninja,Ninja Portable Blender,2025-11-27,5.0,26,positive,portability,Easy to use and take with you,True,,v2,llama3.2
+0ef3ecfa4e,Shark,Shark CryoGlow Face Mask,2025-11-27,1.0,53,negative,performance/results,No visible improvement in skin results after using the product.,True,,v2,llama3.2
+e662075720,Shark,Shark CryoGlow Face Mask,2026-10-27,1.0,17,negative,durability/defects,Product is used when received,True,,v2,llama3.2
+17518889ff,Shark,Shark CryoGlow Face Mask,2026-08-27,1.0,18,negative,performance/results,No visible improvement in wrinkles after six weeks.,True,,v2,llama3.2
+cba40d47fa,Shark,Shark CryoGlow Face Mask,2025-12-27,1.0,32,negative,durability/defects,Stopped working after 4 uses.,True,,v2,llama3.2
+7c65f9ae73,Shark,Shark CryoGlow Face Mask,2025-11-27,2.0,552,negative,performance/results,No visible improvement in wrinkles after four weeks of use.,True,,v2,llama3.2
+2ee4476a0d,Shark,Shark CryoGlow Face Mask,2025-11-27,2.0,63,negative,performance/results,No visible improvement in wrinkles after one use.,True,,v2,llama3.2
+293bd8cca8,Shark,Shark CryoGlow Face Mask,2025-11-27,2.0,492,negative,value for money,Expensive and ineffective.,True,,v2,llama3.2
+0c4b45bead,Shark,Shark CryoGlow Face Mask,2025-11-27,3.0,320,mixed,performance/results,Shows slight improvement in wrinkles after four weeks of daily use.,True,,v2,llama3.2
+8df61a4f68,Shark,Shark CryoGlow Face Mask,2025-11-27,3.0,126,mixed,value for money,Not the most effective long-term investment in skincare.,True,,v2,llama3.2
+cc1be8d3f6,Shark,Shark CryoGlow Face Mask,2025-11-27,3.0,28,mixed,battery/charging,"Decent product, poor charge life.",True,,v2,llama3.2
+9c990c4b99,Shark,Shark CryoGlow Face Mask,2025-12-27,3.0,16,mixed,performance/results,Has not shown significant improvement in results.,True,,v2,llama3.2
+8358b384e5,Shark,Shark CryoGlow Face Mask,2025-11-27,3.0,17,negative,comfort/fit,Causes breakouts and is bulky.,True,,v2,llama3.2
+28bd0cdba3,Shark,Shark CryoGlow Face Mask,2025-11-29,4.0,472,mixed,performance/results,"Improves skin complexion and reduces acne, but has limitations and drawbacks.",True,,v2,llama3.2
+2286ceb3be,Shark,Shark CryoGlow Face Mask,2025-11-29,4.0,803,positive,performance/results,Improves under-eye area appearance and reduces puffiness.,True,,v2,llama3.2
+3ca5e37b5d,Shark,Shark CryoGlow Face Mask,,4.0,507,positive,performance/results,Promises and delivers complete skin rejuvenation technique.,True,,v2,llama3.2
+03a20bcd87,Shark,Shark CryoGlow Face Mask,2025-11-29,4.0,374,mixed,battery/charging,Good effects with poor battery life.,True,,v2,llama3.2
+8df81f4d2b,Shark,Shark CryoGlow Face Mask,2025-11-29,4.0,938,positive,performance/results,"The reviewer is very satisfied with the device's performance, citing improvements in wrinkles, acne, and overall skin health.",True,,v2,llama3.2
+f63905e190,Shark,Shark CryoGlow Face Mask,2025-11-29,4.0,239,mixed,performance/results,No visible improvement in wrinkles after six weeks.,True,,v2,llama3.2
+ebd2c5ac17,Shark,Shark CryoGlow Face Mask,2025-11-29,4.0,78,positive,comfort/fit,Easy to fit and use,True,,v2,llama3.2
+0e32771922,Shark,Shark CryoGlow Face Mask,2025-11-29,4.0,142,mixed,value for money,"Guarantees results with a skincare routine, but has poor battery life.",True,,v2,llama3.2
+e3856ad8f6,Shark,Shark CryoGlow Face Mask,2025-11-29,4.0,56,positive,performance/results,Improves skin results and feels relaxing.,True,,v2,llama3.2
+c420d84b5c,Shark,Shark CryoGlow Face Mask,2026-11-22,4.0,37,positive,performance/results,Cleared up acne drastically,True,,v2,llama3.2
+664d6976a1,Shark,Shark CryoGlow Face Mask,2026-07-29,4.0,22,positive,other,Excited to see the benefits,True,,v2,llama3.2
+1d40209d66,Shark,Shark CryoGlow Face Mask,2025-11-29,4.0,26,negative,value for money,Not sure it is worth the price,True,,v2,llama3.2
+a3c8f9b47b,Shark,Shark CryoGlow Face Mask,2026-07-29,5.0,95,positive,other,Enjoyable experience with the product.,True,,v2,llama3.2
+4b24d6b8bd,Shark,Shark CryoGlow Face Mask,2025-11-29,5.0,61,positive,comfort/fit,Great gift for your wife.,True,,v2,llama3.2
+d483128b5f,Shark,Shark CryoGlow Face Mask,2026-02-28,5.0,18,positive,design/size,Feels great and has great results.,True,,v2,llama3.2
+ee69ae8fc2,Shark,Shark CryoGlow Face Mask,2026-02-28,5.0,57,positive,design/size,Looks great and fits well,True,,v2,llama3.2
+dc4ed2dbbc,Shark,Shark CryoGlow Face Mask,2026-09-29,5.0,9,positive,design/size,Looks great,True,,v2,llama3.2
+8e7e53abd0,Shark,Shark CryoGlow Face Mask,2025-11-29,5.0,73,positive,comfort/fit,Feels very lightweight and doesn't feel heavy at all.,True,,v2,llama3.2
+cfe7fa4733,Shark,Shark CryoGlow Face Mask,2026-07-29,5.0,13,positive,ease of use,Easy to use every day,True,,v2,llama3.2
+377e2af8d4,Shark,Shark CryoGlow Face Mask,2025-11-29,5.0,47,positive,performance/results,Sees visible change in face after daily use.,True,,v2,llama3.2
+ffeb40eec9,Shark,Shark CryoGlow Face Mask,2026-10-29,5.0,29,positive,comfort/fit,Provides a few minutes of me time before bed.,True,,v2,llama3.2
+cdba3836fd,Shark,Shark CryoGlow Face Mask,2026-02-28,5.0,20,positive,comfort/fit,Very comfortable and relaxing.,True,,v2,llama3.2
+8a9027a693,Shark,Shark CryoGlow Face Mask,2026-02-28,5.0,18,positive,performance/results,Shows visible results after consistent use.,True,,v2,llama3.2
+b0ea28f8e2,Shark,Shark CryoGlow Face Mask,2026-05-29,5.0,53,positive,performance/results,Works wonders and keeps me looking young and well kept.,True,,v2,llama3.2
+ccf045db79,Shark,Shark CryoGlow Face Mask,2026-07-29,5.0,30,positive,performance/results,Helped clear up bad acne with patience and consistency.,True,,v2,llama3.2
+4b837cc499,Shark,Shark CryoGlow Face Mask,2025-11-29,5.0,14,positive,performance/results,Proven to be highly effective,True,,v2,llama3.2
+58fd3b4962,Shark,Shark CryoGlow Face Mask,2025-11-29,5.0,15,positive,design/size,It’s a really good product.,True,,v2,llama3.2
+8c851e5c31,Shark,Shark CryoGlow Face Mask,2025-11-29,5.0,16,positive,comfort/fit,Looks and feels like a new face after use.,True,,v2,llama3.2
+20e38cd255,Shark,Shark CryoGlow Face Mask,2025-11-29,5.0,13,positive,other,Best care routine invented,True,,v2,llama3.2
+fb5ed9801f,Shark,Shark CryoGlow Face Mask,2025-11-29,5.0,49,positive,comfort/fit,Looks great and received compliments on my face.,True,,v2,llama3.2
