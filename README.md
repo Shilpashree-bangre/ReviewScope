@@ -106,7 +106,29 @@ Collecting real data surfaced several issues that the pipeline needs to handle:
 - **Reviewer types:** Most reviews are marked "Incentivized," and some come from Best Buy's Tech Insider Network or Best Buy employees, so they may lean positive.
 
 ---
+---
 
+## Results
+
+### Prompt v1 accuracy
+
+21 reviews (7 per product) were randomly sampled and checked by hand.
+
+| Product | Sentiment correct | Theme correct |
+|---|---|---|
+| Ninja Air Fryer | 6/7 | 5/7 |
+| Ninja Portable Blender | 7/7 | 5/7 |
+| Shark CryoGlow Face Mask | 6/7 | 1/7 |
+| **Total** | **19/21 (90%)** | **11/21 (52%)** |
+
+**What v1 got right:**
+- Sentiment was highly accurate. All 1–2 star reviews were labeled negative, and 40 of 41 five-star reviews were labeled positive.
+- It correctly identified sarcasm: a review calling the blender a "polite suggestion blender" was labeled negative despite its positive-sounding words.
+
+**What v1 got wrong:**
+- **The theme list didn't fit all products.** It was written for kitchen appliances, so CryoGlow reviews about skin results were forced into themes like "design/size" or "value for money" (1 of 7 correct).
+- **Mixed reviews were under-detected.** Both sentiment errors were reviews with clear praise and a clear complaint that should have been labeled mixed. Most 3-star reviews were labeled negative.
+- **The model invented themes** not on the list ("blending performance," "portability/travel," "battery life"), which showed exactly which themes were missing.
 ## Setup
 
 ```bash
@@ -125,7 +147,7 @@ Usage instructions will be added as the pipeline is completed.
 
 - [x] Set up repository and tools
 - [x] Collect and document review data
-- [ ] Clean data and label reviews with the LLM
+- [x] Clean data and label reviews with the LLM
 - [ ] Measure labeling accuracy and refine the prompt
 - [ ] Build the automated pipeline
 - [ ] Build the Power BI dashboard

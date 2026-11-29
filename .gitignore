@@ -229,3 +229,4 @@ data/raw/
 # Large Power BI file (share a screenshot instead)
 *.pbix
 data/labeled_reviews.csv
+data/accuracy_check_*.csv
