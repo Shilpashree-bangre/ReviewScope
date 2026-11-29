@@ -2,7 +2,7 @@
 
 **LLM-powered pipeline and AI agent that labels real Shark and Ninja customer reviews, detects rising complaints, and visualizes insights in Power BI.**
 
-> 🚧 **Status:** In progress. Data collection, LLM labeling, and two rounds of prompt improvement are complete. Automation, dashboard, and agent are being built.
+> 🚧 **Status:** In progress. Data collection, LLM labeling, prompt engineering (three versions), and accuracy checks are complete. Automation, dashboard, and agent are being built.
 
 ---
 
@@ -30,7 +30,8 @@ Consumer product companies receive thousands of reviews across many products. Re
 | Data collection | 145 real reviews from 3 products across 2 brands | ✅ Done |
 | Data cleaning | Remove duplicates, blanks, and very short reviews with pandas | ✅ Done |
 | LLM labeling | Llama 3.2 labels sentiment, theme, and a short summary for each review | ✅ Done |
-| Prompt engineering | Structured prompt with a fixed theme list, definitions, rules, examples, and JSON output, with documented versions | ✅ Done (v2), 🔄 v2.1 in progress |
+| Prompt engineering | Structured prompt with a fixed theme list, definitions, rules, chat-turn examples, and JSON output, with three documented versions | ✅ Done (final: v2.1) |
+| Guardrails | Automatic checks for copied or leaked summaries (with automatic retry) and a keyword safety flag for human review | ✅ Done |
 | Accuracy check | Hand-checked sample of 21 reviews to measure labeling accuracy for each prompt version | ✅ Done |
 | Automated pipeline | One script that cleans and labels only new reviews, schedulable weekly | ⏳ Planned |
 | Power BI dashboard | Top complaints, sentiment by brand, themes by product, trends over time | ⏳ Planned |
@@ -62,7 +63,7 @@ ReviewScope/
 ├── images/                          # Dashboard screenshots (coming soon)
 ├── 01_label_reviews.ipynb           # Cleaning and labeling with prompt v1
 ├── 02_prompt_v2.ipynb               # Prompt v2 and v1-vs-v2 comparison
-├── 03_prompt_v2_1.ipynb             # Prompt v2.1 (in progress)
+├── 03_prompt_v2_1.ipynb             # Prompt v2.1 (final), guardrails, and v2-vs-v2.1 comparison
 ├── pipeline.py                      # Automated cleaning and labeling (coming soon)
 ├── agent.py                         # AI agent (coming soon)
 └── README.md
@@ -147,8 +148,28 @@ Prompt v2 added a theme list that fits all products, definitions for every theme
 - v2 fixed 8 theme labels but broke 2 that v1 had right, which is why every prompt change is measured.
 - Each review gets one main theme, so secondary issues (such as noise or skin reactions mentioned alongside other topics) can be hidden.
 
-### Prompt v2.1 (in progress)
-A follow-up check found that 6 of 144 v2 summaries were copied word for word from the prompt's examples, and 3 described things the reviewer never said. Prompt v2.1 moves the examples into separate chat messages, uses example products that are not in the dataset, adds a "safety first" rule, and adds an automatic check that flags copied summaries.
+### Prompt v2.1 (final)
+
+A follow-up check found that **6 of 144 v2 summaries were copied word for word from the prompt's examples**, and 3 described things the reviewer never said. In the most serious case, a review reporting that the CryoGlow "left permanent raised marks on my face" was summarized as "No visible improvement in wrinkles."
+
+v2.1 moved the examples into separate chat turns, used example products that are not in the dataset, and added a "safety first" rule and a battery rule.
+
+| | v1 | v2 | v2.1 (final) |
+|---|---|---|---|
+| Sentiment accuracy (21 checked) | 19/21 (90%) | 20/21 (95%) | 20/21 (95%) |
+| Theme accuracy (21 checked) | 11/21 (52%) | 17/21 (81%) | 14/21 (67%) |
+| Invalid labels (all 144) | 3 | 0 | 0 |
+| Summaries copied from examples (all 144) | n/a | 6 (3 false) | 0 |
+| Blender battery complaints found | 9 | 6 | 13 |
+
+**Why v2.1 is the final version, despite a lower theme score than v2:** summaries are what a product team reads, and v2 invented some of them, including hiding a skin injury. The theme difference is 3 reviews out of 21, which isn't conclusive for a sample this small, and v2.1's theme counts across all 144 reviews better match what was observed while collecting the data. Most v2.1 theme errors come from one rule ("value for money" used without any mention of price), which is the first planned improvement.
+
+### Guardrails
+Prompts alone can't guarantee a small model follows every rule, so the code adds three checks:
+
+1. **Copy check:** flags summaries identical to an example. Result: 0.
+2. **Example-leak check:** flags summaries that mention an example product the review never mentions. Result: 2 caught and automatically relabeled without examples, leaving 0.
+3. **Safety flag:** marks any review mentioning smoke, burns, rashes, bumps, breakouts, chemicals, sharp parts, or overheating for human review. Result: 14 flagged, of which the LLM labeled only 3 as safety, so the keyword flag is a necessary safety net, not an extra.
 
 ---
 
@@ -162,7 +183,7 @@ ollama pull llama3.2
 pip install ollama pandas openpyxl
 ```
 
-Run the notebooks in order: `01_label_reviews.ipynb`, `02_prompt_v2.ipynb`, then `03_prompt_v2_1.ipynb`. Usage instructions for the automated pipeline will be added when it is complete.
+Run the notebooks in order: `01_label_reviews.ipynb`, `02_prompt_v2.ipynb`, then `03_prompt_v2_1.ipynb`. The final labels (prompt v2.1) are saved to `data/labeled_reviews.csv`, with a public version without review text in `data/labeled_reviews_public.csv`. Usage instructions for the automated pipeline will be added when it is complete.
 
 ---
 
@@ -172,7 +193,7 @@ Run the notebooks in order: `01_label_reviews.ipynb`, `02_prompt_v2.ipynb`, then
 - [x] Collect and document review data
 - [x] Clean data and label reviews with the LLM
 - [x] Measure labeling accuracy and refine the prompt (v1 → v2)
-- [ ] Fix copied summaries with prompt v2.1
+- [x] Fix copied summaries with prompt v2.1 and add guardrails
 - [ ] Build the automated pipeline
 - [ ] Build the Power BI dashboard
 - [ ] Build the AI agent

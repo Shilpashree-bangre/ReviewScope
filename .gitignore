@@ -230,5 +230,4 @@ data/raw/
 *.pbix
 data/labeled_reviews.csv
 data/accuracy_check_*.csv
-data/labeled_reviews_v1.csv
 data/labeled_reviews_v*.csv
