@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Raw customer reviews (not mine to publish)
+data/new/
+data/raw/
+*.xlsx
+
+# Large Power BI file (share a screenshot instead)
+*.pbix
