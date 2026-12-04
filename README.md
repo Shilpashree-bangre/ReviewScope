@@ -2,7 +2,7 @@
 
 **LLM-powered pipeline and AI agent that labels real Shark and Ninja customer reviews, detects rising complaints, and visualizes insights in Power BI.**
 
-> 🚧 **Status:** In progress. Data collection, LLM labeling, prompt engineering (three versions), and accuracy checks are complete. Automation, dashboard, and agent are being built.
+> 🚧 **Status:** In progress. Data collection, LLM labeling, prompt engineering (three versions), accuracy checks, and the automated pipeline are complete. The Power BI dashboard is being built.
 
 ---
 
@@ -33,7 +33,7 @@ Consumer product companies receive thousands of reviews across many products. Re
 | Prompt engineering | Structured prompt with a fixed theme list, definitions, rules, chat-turn examples, and JSON output, with three documented versions | ✅ Done (final: v2.1) |
 | Guardrails | Automatic checks for copied or leaked summaries (with automatic retry) and a keyword safety flag for human review | ✅ Done |
 | Accuracy check | Hand-checked sample of 21 reviews to measure labeling accuracy for each prompt version | ✅ Done |
-| Automated pipeline | One script that cleans and labels only new reviews, schedulable weekly | ⏳ Planned |
+| Automated pipeline | `pipeline.py` cleans and labels only new reviews, runs guardrails, and logs every run | ✅ Done |
 | Power BI dashboard | Top complaints, sentiment by brand, themes by product, trends over time | ⏳ Planned |
 | AI agent | Uses tools to count complaints, check trends, and find examples, then writes a short report | ⏳ Planned |
 
@@ -57,14 +57,15 @@ ReviewScope/
 ├── data/
 │   ├── raw/                         # Collected reviews (kept private, not on GitHub)
 │   ├── new/                         # New review files for the automated pipeline
-│   └── labeled_reviews_public.csv   # LLM labels without full review text
+│   ├── labeled_reviews_public.csv   # LLM labels without full review text
+│   └── pipeline_log.csv             # One row per pipeline run (counts only)
 ├── prompts/
 │   └── prompt_versions.md           # Every prompt version, what changed, and its accuracy
 ├── images/                          # Dashboard screenshots (coming soon)
 ├── 01_label_reviews.ipynb           # Cleaning and labeling with prompt v1
 ├── 02_prompt_v2.ipynb               # Prompt v2 and v1-vs-v2 comparison
 ├── 03_prompt_v2_1.ipynb             # Prompt v2.1 (final), guardrails, and v2-vs-v2.1 comparison
-├── pipeline.py                      # Automated cleaning and labeling (coming soon)
+├── pipeline.py                      # Automated pipeline: clean, label new reviews, guardrails, log
 ├── agent.py                         # AI agent (coming soon)
 └── README.md
 ```
@@ -81,7 +82,7 @@ ReviewScope/
 | Ninja Portable Blender | Ninja Blast 18 oz. Portable Blender | BC151 (reviews span all colors) | Best Buy (SKU 13157050) | 54 |
 | Shark CryoGlow Face Mask | Shark CryoGlow Under-Eye Cooling + LED Anti-Aging & Skin Clearing Face Mask | FW312 (reviews span all colors) | Best Buy (SKU 6593586) | 42 |
 
-**Total:** 145 reviews across 3 products and 2 brands, collected manually from Best Buy in November 2026, covering every star rating from 1 to 5. After cleaning, 144 unique reviews remain.
+**Total:** 145 reviews across 3 products and 2 brands, collected manually from Best Buy in November 2026, covering every star rating from 1 to 5. After cleaning, 144 unique reviews remain. A December 2026 batch of 16 new Ninja Air Fryer reviews was added through the automated pipeline, for 160 labeled reviews in total.
 
 ### Data fields
 
@@ -183,7 +184,36 @@ ollama pull llama3.2
 pip install ollama pandas openpyxl
 ```
 
-Run the notebooks in order: `01_label_reviews.ipynb`, `02_prompt_v2.ipynb`, then `03_prompt_v2_1.ipynb`. The final labels (prompt v2.1) are saved to `data/labeled_reviews.csv`, with a public version without review text in `data/labeled_reviews_public.csv`. Usage instructions for the automated pipeline will be added when it is complete.
+The notebooks (`01_label_reviews.ipynb`, `02_prompt_v2.ipynb`, `03_prompt_v2_1.ipynb`) document how the prompt was developed and tested.
+
+### Running the automated pipeline
+
+1. Put one or more new review files (`.xlsx` or `.csv`) in `data/new/`, with the columns `brand`, `product`, `date`, `rating`, `review_text`.
+2. Make sure the Ollama app is running.
+3. Run:
+
+```bash
+python pipeline.py
+```
+
+The pipeline:
+1. **Loads** every new file in `data/new/`.
+2. **Cleans** the reviews (blanks, duplicates, reviews under 5 words) and gives each one a stable ID.
+3. **Labels only reviews it hasn't seen before,** using prompt v2.1, so old reviews are never relabeled.
+4. **Runs the guardrails:** retries any copied or leaked summary without examples, and flags possible safety issues for human review, printing them at the end.
+5. **Saves and logs:** appends to `data/labeled_reviews.csv`, updates the public file, moves processed files to `data/new/processed/`, and adds a row to `data/pipeline_log.csv`.
+
+It can be scheduled (for example, weekly with Windows Task Scheduler) so new reviews are labeled without anyone running it by hand.
+
+### Pipeline test results
+
+| Test | Result |
+|---|---|
+| Re-running on the original 145 reviews | 144 recognized as already labeled, 0 relabeled |
+| 16 new five-star Ninja Air Fryer reviews (December 2026) | 16 labeled in about 3 minutes; 0 invalid labels, 0 copied summaries, 0 errors |
+| Safety flags on the new batch | 2, both false alarms about burnt food ("burning" fries), dismissed on review |
+
+The safety flag is designed to over-flag: checking a few harmless reviews is better than missing a real injury. A smarter version that separates food burns from skin burns is a planned improvement. Usage instructions for the automated pipeline will be added when it is complete.
 
 ---
 
@@ -194,7 +224,7 @@ Run the notebooks in order: `01_label_reviews.ipynb`, `02_prompt_v2.ipynb`, then
 - [x] Clean data and label reviews with the LLM
 - [x] Measure labeling accuracy and refine the prompt (v1 → v2)
 - [x] Fix copied summaries with prompt v2.1 and add guardrails
-- [ ] Build the automated pipeline
+- [x] Build the automated pipeline
 - [ ] Build the Power BI dashboard
 - [ ] Build the AI agent
 - [ ] Add findings, limitations, and next steps
