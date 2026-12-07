@@ -2,7 +2,7 @@
 
 **LLM-powered pipeline and AI agent that labels real Shark and Ninja customer reviews, detects rising complaints, and visualizes insights in Power BI.**
 
-> 🚧 **Status:** In progress. Data collection, LLM labeling, prompt engineering (three versions), accuracy checks, and the automated pipeline are complete. The Power BI dashboard is being built.
+> 🚧 **Status:** In progress. Data collection, LLM labeling, prompt engineering (three versions), accuracy checks, and the automated pipeline are complete. The Power BI dashboard is complete.
 
 ---
 
@@ -34,7 +34,7 @@ Consumer product companies receive thousands of reviews across many products. Re
 | Guardrails | Automatic checks for copied or leaked summaries (with automatic retry) and a keyword safety flag for human review | ✅ Done |
 | Accuracy check | Hand-checked sample of 21 reviews to measure labeling accuracy for each prompt version | ✅ Done |
 | Automated pipeline | `pipeline.py` cleans and labels only new reviews, runs guardrails, and logs every run | ✅ Done |
-| Power BI dashboard | Top complaints, sentiment by brand, themes by product, trends over time | ⏳ Planned |
+| Power BI dashboard | Top complaints, sentiment by product, a complaint heatmap, complaints by year, and a product filter | ✅ Done |
 | AI agent | Uses tools to count complaints, check trends, and find examples, then writes a short report | ⏳ Planned |
 
 ---
@@ -61,7 +61,8 @@ ReviewScope/
 │   └── pipeline_log.csv             # One row per pipeline run (counts only)
 ├── prompts/
 │   └── prompt_versions.md           # Every prompt version, what changed, and its accuracy
-├── images/                          # Dashboard screenshots (coming soon)
+├── images/
+│   └── dashboard.png                # Power BI dashboard screenshot
 ├── 01_label_reviews.ipynb           # Cleaning and labeling with prompt v1
 ├── 02_prompt_v2.ipynb               # Prompt v2 and v1-vs-v2 comparison
 ├── 03_prompt_v2_1.ipynb             # Prompt v2.1 (final), guardrails, and v2-vs-v2.1 comparison
@@ -172,6 +173,31 @@ Prompts alone can't guarantee a small model follows every rule, so the code adds
 2. **Example-leak check:** flags summaries that mention an example product the review never mentions. Result: 2 caught and automatically relabeled without examples, leaving 0.
 3. **Safety flag:** marks any review mentioning smoke, burns, rashes, bumps, breakouts, chemicals, sharp parts, or overheating for human review. Result: 14 flagged, of which the LLM labeled only 3 as safety, so the keyword flag is a necessary safety net, not an extra.
 
+## Dashboard
+
+![ReviewScope Power BI dashboard](images/dashboard.png)
+
+The Power BI dashboard is built from the labeled reviews (160 reviews, prompt v2.1) and has a product filter that updates every chart.
+
+| Chart | What it shows |
+|---|---|
+| Top complaint themes | The most common themes in negative and mixed reviews |
+| Sentiment by product | The share of positive, mixed, and negative reviews for each product |
+| Complaint themes by product | A heatmap of which complaints belong to which product |
+| Complaints by year | Negative and mixed reviews per year, by product |
+
+### Key findings
+
+1. **Battery is the Ninja Blast portable blender's biggest problem.** 13 of its 33 negative or mixed reviews (39%) are about battery or charging, the strongest single signal in the dataset. Battery complaints also appear in 4-star reviews, which suggests a real product weakness rather than a few unhappy customers.
+2. **The blender is the only product with more negative than positive reviews** in the sample (44% negative vs. 39% positive).
+3. **CryoGlow complaints are mostly about results** (8 of 17 negative or mixed reviews). Reviewers often praise its build quality but doubt its effectiveness. Reviews describing skin reactions are flagged separately by the safety check.
+4. **Air fryer complaints are spread across several themes** (durability/defects 5, performance/results 4, noise 3), with no single dominant issue.
+
+### Reading the dashboard correctly
+
+- **The sample is not representative of all customers.** Low-rated reviews were collected on purpose so there would be complaints to analyze. For example, about 84% of the CryoGlow's Best Buy reviews are 5 stars, compared with about 43% in this sample. The percentages describe this sample, not the full customer base.
+- **Dates are approximate.** Best Buy shows relative dates ("1 year ago"), which were converted to exact dates. Many reviews therefore share the same converted date, which caused an artificial spike when the chart was grouped by quarter. The chart uses years instead, which is honest at that level of detail.
+
 ---
 
 ## Setup
@@ -225,7 +251,7 @@ The safety flag is designed to over-flag: checking a few harmless reviews is bet
 - [x] Measure labeling accuracy and refine the prompt (v1 → v2)
 - [x] Fix copied summaries with prompt v2.1 and add guardrails
 - [x] Build the automated pipeline
-- [ ] Build the Power BI dashboard
+- [x] Build the Power BI dashboard
 - [ ] Build the AI agent
 - [ ] Add findings, limitations, and next steps
 
