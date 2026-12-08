@@ -2,7 +2,7 @@
 
 **LLM-powered pipeline and AI agent that labels real Shark and Ninja customer reviews, detects rising complaints, and visualizes insights in Power BI.**
 
-> 🚧 **Status:** In progress. Data collection, LLM labeling, prompt engineering (three versions), accuracy checks, and the automated pipeline are complete. The Power BI dashboard is complete.
+> 🚧 **Status:** In progress. Data collection, LLM labeling, prompt engineering (three versions), accuracy checks, the automated pipeline, the Power BI dashboard, and the AI agent are complete.
 
 ---
 
@@ -35,7 +35,7 @@ Consumer product companies receive thousands of reviews across many products. Re
 | Accuracy check | Hand-checked sample of 21 reviews to measure labeling accuracy for each prompt version | ✅ Done |
 | Automated pipeline | `pipeline.py` cleans and labels only new reviews, runs guardrails, and logs every run | ✅ Done |
 | Power BI dashboard | Top complaints, sentiment by product, a complaint heatmap, complaints by year, and a product filter | ✅ Done |
-| AI agent | Uses tools to count complaints, check trends, and find examples, then writes a short report | ⏳ Planned |
+| AI agent | `agent.py` decides which tools to call (count complaints, check trends, fetch examples, list safety flags), then writes a short report checked by guardrails | ✅ Done |
 
 ---
 
@@ -67,7 +67,7 @@ ReviewScope/
 ├── 02_prompt_v2.ipynb               # Prompt v2 and v1-vs-v2 comparison
 ├── 03_prompt_v2_1.ipynb             # Prompt v2.1 (final), guardrails, and v2-vs-v2.1 comparison
 ├── pipeline.py                      # Automated pipeline: clean, label new reviews, guardrails, log
-├── agent.py                         # AI agent (coming soon)
+├── agent.py                         # AI agent with tool calling and report guardrails
 └── README.md
 ```
 
@@ -198,6 +198,47 @@ The Power BI dashboard is built from the labeled reviews (160 reviews, prompt v2
 - **The sample is not representative of all customers.** Low-rated reviews were collected on purpose so there would be complaints to analyze. For example, about 84% of the CryoGlow's Best Buy reviews are 5 stars, compared with about 43% in this sample. The percentages describe this sample, not the full customer base.
 - **Dates are approximate.** Best Buy shows relative dates ("1 year ago"), which were converted to exact dates. Many reviews therefore share the same converted date, which caused an artificial spike when the chart was grouped by quarter. The chart uses years instead, which is honest at that level of detail.
 
+## AI Agent
+
+`agent.py` answers questions in plain English. The LLM decides which tools to call, reads the results, and writes a short report based only on the data.
+
+```bash
+python agent.py "What is the biggest problem with the Ninja blender, and is it getting worse?"
+python agent.py            # interactive mode
+```
+
+### Tools the agent can use
+
+| Tool | What it does |
+|---|---|
+| `count_complaints` | Counts negative and mixed reviews by theme, with percentages calculated in code |
+| `check_trend` | Compares a theme in the last 12 months with earlier reviews: rising, falling, or about the same |
+| `get_examples` | Returns real complaint summaries to use as evidence |
+| `list_safety_flags` | Lists reviews flagged by the safety check, grouped by issue type, most serious first |
+
+The agent prints each tool it chooses (for example, `🔧 Step 1: count_complaints(...)`), so its reasoning is visible.
+
+### Report guardrails
+
+The first test run showed why an agent needs checks in code, not just instructions. Asked about the blender, it called one tool, then **invented customer quotes**, miscalculated a percentage, and addressed its recommendation to Best Buy instead of SharkNinja. The agent now enforces:
+
+1. **Required steps:** a complaint report is sent back until the agent has checked the trend and fetched real examples.
+2. **Quote check:** every quoted phrase must appear in what the tools returned; invented quotes are rejected and rewritten.
+3. **No trend claims without data:** mentioning a trend without calling `check_trend` sends the report back.
+4. **Safety reports must say flags need human confirmation.**
+5. **No model math:** tools return percentages, so the model doesn't calculate.
+6. **A step limit** so the agent can't loop forever, and a caveat line added to every report.
+
+A 🛡️ line appears in the output whenever a guardrail steps in.
+
+### Test results
+
+| Question | Result |
+|---|---|
+| Biggest problem with the Ninja blender, and is it getting worse? | Guardrails made it check the trend and fetch examples. Found battery/charging (13 complaints) and that it is **about the same** recently (20%) as earlier (25%): a long-standing design issue, not a new defect. All examples were real. |
+| What are customers complaining about for the CryoGlow? | performance/results (47% of its complaints), with real examples about no visible results. A too-strict quote check was found and fixed. |
+| Are there any safety concerns? | Listed skin reactions (CryoGlow), chemicals, sharp parts, and burns by product, with real examples and a note that each flag needs human confirmation. It omitted the air fryer smoke category, a remaining limitation of the small model. |
+
 ---
 
 ## Setup
@@ -252,7 +293,7 @@ The safety flag is designed to over-flag: checking a few harmless reviews is bet
 - [x] Fix copied summaries with prompt v2.1 and add guardrails
 - [x] Build the automated pipeline
 - [x] Build the Power BI dashboard
-- [ ] Build the AI agent
+- [x] Build the AI agent
 - [ ] Add findings, limitations, and next steps
 
 ---
